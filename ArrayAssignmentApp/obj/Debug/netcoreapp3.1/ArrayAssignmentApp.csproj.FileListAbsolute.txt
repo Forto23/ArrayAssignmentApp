@@ -1,0 +1,13 @@
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\bin\Debug\netcoreapp3.1\ArrayAssignmentApp.exe
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\bin\Debug\netcoreapp3.1\ArrayAssignmentApp.deps.json
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\bin\Debug\netcoreapp3.1\ArrayAssignmentApp.runtimeconfig.json
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\bin\Debug\netcoreapp3.1\ArrayAssignmentApp.runtimeconfig.dev.json
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\bin\Debug\netcoreapp3.1\ArrayAssignmentApp.dll
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\bin\Debug\netcoreapp3.1\ArrayAssignmentApp.pdb
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\obj\Debug\netcoreapp3.1\ArrayAssignmentApp.csproj.AssemblyReference.cache
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\obj\Debug\netcoreapp3.1\ArrayAssignmentApp.AssemblyInfoInputs.cache
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\obj\Debug\netcoreapp3.1\ArrayAssignmentApp.AssemblyInfo.cs
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\obj\Debug\netcoreapp3.1\ArrayAssignmentApp.csproj.CoreCompileInputs.cache
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\obj\Debug\netcoreapp3.1\ArrayAssignmentApp.dll
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\obj\Debug\netcoreapp3.1\ArrayAssignmentApp.pdb
+C:\Users\gabf1\source\repos\ArrayAssignmentApp\ArrayAssignmentApp\obj\Debug\netcoreapp3.1\ArrayAssignmentApp.genruntimeconfig.cache
